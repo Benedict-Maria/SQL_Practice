@@ -1,0 +1,1 @@
+A personal archive of SQL explorations built through hands-on practice. Each query reflects problem-solving approaches, logic building, and experimentation with real scenarios. Structured progressively to track growth, strengthen concepts, and serve as a quick reference for continuous learning and refinement.
